@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+sample_output/bug_report.json
+sample_output/bug_report.md
+output/

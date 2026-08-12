@@ -1,0 +1,37 @@
+[
+  {
+    "ticket_id": 1,
+    "category": "Account Access",
+    "severity": "High",
+    "summary": "Customer locked out of account despite recent password reset.",
+    "suggested_action": "Escalate to auth team to check for session/cache invalidation bug."
+  },
+  {
+    "ticket_id": 2,
+    "category": "Feature Request",
+    "severity": "Low",
+    "summary": "Customer requests a dark mode option for the dashboard.",
+    "suggested_action": "Log in product backlog as a UI enhancement request."
+  },
+  {
+    "ticket_id": 3,
+    "category": "Billing",
+    "severity": "Medium",
+    "summary": "Customer was double-charged for their monthly subscription.",
+    "suggested_action": "Verify billing logs and issue refund for duplicate charge."
+  },
+  {
+    "ticket_id": 4,
+    "category": "How-To Question",
+    "severity": "Low",
+    "summary": "Customer cannot locate the CSV export option in settings.",
+    "suggested_action": "Point customer to Settings > Data > Export, and add tooltip if missing."
+  },
+  {
+    "ticket_id": 5,
+    "category": "Bug",
+    "severity": "Critical",
+    "summary": "API returning 500 errors on /v1/reports, causing production outage.",
+    "suggested_action": "Page on-call engineer immediately; check recent deploys to /v1/reports."
+  }
+]

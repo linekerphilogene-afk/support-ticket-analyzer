@@ -1,0 +1,27 @@
+Ticket #1
+Customer: Hi, I've tried logging into my account 5 times now and it keeps saying "invalid credentials" even though I just reset my password 10 minutes ago. This is urgent, I need to access an invoice for my accountant today.
+Agent: I'm sorry about that! Let me look into it right away.
+
+---
+
+Ticket #2
+Customer: Would it be possible to add a dark mode to the dashboard? I use the app at night a lot and the white background is pretty harsh on the eyes.
+Agent: Thanks for the suggestion, I'll pass it along to the product team!
+
+---
+
+Ticket #3
+Customer: I was charged twice this month for my subscription - once on the 1st and once on the 3rd. Can you refund the duplicate charge?
+Agent: I apologize for the inconvenience, let me check your billing history.
+
+---
+
+Ticket #4
+Customer: How do I export my data to a CSV file? I can't find the option anywhere in the settings menu.
+Agent: No problem, I can walk you through that.
+
+---
+
+Ticket #5
+Customer: The API has been returning 500 errors for the last 20 minutes on every request to /v1/reports. Our production system is down because of this.
+Agent: Escalating this immediately to engineering.
